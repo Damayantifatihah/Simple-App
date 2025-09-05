@@ -27,16 +27,16 @@ class TodoItem extends StatelessWidget {
       ),
       child: Row(
         children: [
-          // Tombol centang custom
+          // 🔲 Tombol ceklis kotak pink
           GestureDetector(
             onTap: () => context.read<TodoProvider>().toggleTodo(index),
             child: Container(
               width: 28,
               height: 28,
               decoration: BoxDecoration(
-                color: todo.isDone ? Colors.teal : Colors.white,
-                border: Border.all(color: Colors.teal, width: 2),
-                borderRadius: BorderRadius.circular(50),
+                color: todo.isDone ? Colors.pink : Colors.white,
+                border: Border.all(color: Colors.pink, width: 2),
+                borderRadius: BorderRadius.circular(6), // ⬅ kotak
               ),
               child: todo.isDone
                   ? const Icon(Icons.check, color: Colors.white, size: 18)
@@ -45,7 +45,7 @@ class TodoItem extends StatelessWidget {
           ),
           const SizedBox(width: 12),
 
-          // Judul tugas
+          // 📝 Judul tugas
           Expanded(
             child: Text(
               todo.title,
@@ -60,7 +60,7 @@ class TodoItem extends StatelessWidget {
             ),
           ),
 
-          // Tombol hapus kecil
+          // ❌ Tombol hapus
           IconButton(
             icon: const Icon(Icons.close, color: Colors.redAccent, size: 20),
             onPressed: () {

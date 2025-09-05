@@ -21,7 +21,7 @@ class _AddTodoScreenState extends State<AddTodoScreen> {
             TextField(
               controller: _controller,
               decoration: const InputDecoration(
-                labelText: "Tugas baru",
+                labelText: "Tuliskan Tugas Baru Mu",
                 border: OutlineInputBorder(),
               ),
             ),
